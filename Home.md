@@ -13,7 +13,7 @@
 
 [Archivo de predicciones con los datos de prueba](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Predicciones_datos_de_prueba_proyecto1.xlsx)
 
-[Video de resultados]()
+[Video de resultados](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Video%20etapa%201.mp4)
 
 [Enlace a los datos ya preparados del conjunto](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/datosPreparadosConjunto.csv)
 
