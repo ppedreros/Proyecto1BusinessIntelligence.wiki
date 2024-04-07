@@ -1,1 +1,14 @@
-Welcome to the Proyecto1BusinessIntelligence wiki!
+# Wiki Proyecto 1 Inteligencia de Negocios:
+
+* Pablo Pedreros - 202112491 
+* Jairo Garavito Correa - 202111499
+* Nicolas Camargo - 202020782
+
+
+
+
+[Enlace al notebook](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Proyecto1_etapa1.ipynb)
+
+[Enlace al documento de entrega etapa 1](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Proyecto%20BI%20-%201.pdf)
+
+[Archivo de predicciones con los datos de prueba](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Predicciones_datos_de_prueba_proyecto1.xlsx)
