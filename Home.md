@@ -12,3 +12,5 @@
 [Enlace al documento de entrega etapa 1](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Proyecto%20BI%20-%201.pdf)
 
 [Archivo de predicciones con los datos de prueba](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Predicciones_datos_de_prueba_proyecto1.xlsx)
+
+[Video de resultados]()
