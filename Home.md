@@ -18,3 +18,6 @@
 [Enlace a los datos ya preparados del conjunto](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/datosPreparadosConjunto.csv)
 
 [Enlace a los datos ya preparados del conjunto y vectorizados](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/datosPreparadosVectorizados.csv)
+
+
+# Entregas Etapa 2 #
