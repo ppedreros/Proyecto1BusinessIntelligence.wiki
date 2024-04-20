@@ -21,3 +21,7 @@
 
 
 # Entregas Etapa 2 #
+
+[Enlace al notebook de pipeline](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa2/Back/notebookCreacionPipeline.ipynb)
+
+[Enlace front y back con readme de instalaciones](https://github.com/ppedreros/Proyecto1BusinessIntelligence/tree/main/Etapa2)
