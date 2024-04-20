@@ -5,16 +5,16 @@
 * Nicolas Camargo - 202020782
 
 
+# Entregas etapa 1
 
+[Enlace al notebook](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/Proyecto1_etapa1.ipynb)
 
-[Enlace al notebook](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Proyecto1_etapa1.ipynb)
+[Enlace al documento de entrega etapa 1](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/Proyecto%20BI%20-%201.pdf)
 
-[Enlace al documento de entrega etapa 1](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Proyecto%20BI%20-%201.pdf)
+[Archivo de predicciones con los datos de prueba](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/Predicciones_datos_de_prueba_proyecto1.xlsx)
 
-[Archivo de predicciones con los datos de prueba](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Predicciones_datos_de_prueba_proyecto1.xlsx)
+[Video de resultados](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/Video%20etapa%201.mp4)
 
-[Video de resultados](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Video%20etapa%201.mp4)
+[Enlace a los datos ya preparados del conjunto](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/datosPreparadosConjunto.csv)
 
-[Enlace a los datos ya preparados del conjunto](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/datosPreparadosConjunto.csv)
-
-[Enlace a los datos ya preparados del conjunto y vectorizados](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/datosPreparadosVectorizados.csv)
+[Enlace a los datos ya preparados del conjunto y vectorizados](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/datosPreparadosVectorizados.csv)
