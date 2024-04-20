@@ -5,7 +5,7 @@
 * Nicolas Camargo - 202020782
 
 
-# Entregas etapa 1
+# Entregas etapa 1 #
 
 [Enlace al notebook](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa1/Proyecto1_etapa1.ipynb)
 
