@@ -25,3 +25,7 @@
 [Enlace al notebook de pipeline](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa2/Back/notebookCreacionPipeline.ipynb)
 
 [Enlace front y back con readme de instalaciones](https://github.com/ppedreros/Proyecto1BusinessIntelligence/tree/main/Etapa2)
+
+[Documento de entrega etapa 2](https://github.com/ppedreros/Proyecto1BusinessIntelligence/blob/main/Etapa2/Proyecto%201%20-%20etapa%202%20(1).pdf)
+
+[Video de funcionamiento etapa 2](https://[ugc.padletcdn.com/uploads/padlet-uploads/994776147/8b1dab39cff3e94d75418147e64de5c0/Proyecto_1_Etapa2.mp4?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ6pNWe_mUcoItk3IVguP10Q5qboqBtiqYmj2VigEybBeOJ_KU5YY_vmzt3Gn3PjX92h_b-2y8oOC_iHq3tAb5eLejUlgjR-DIVFCWQ4tUl9yHe0ClG5f44AQXaWpKrD33DaDA-5tpU6SL9XqmEyjuW8=](https://ugc.padletcdn.com/uploads/padlet-uploads/994776147/8b1dab39cff3e94d75418147e64de5c0/Proyecto_1_Etapa2.mp4?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ6pNWe_mUcoItk3IVguP10Q5qboqBtiqYmj2VigEybBeOJ_KU5YY_vmzt3Gn3PjX92h_b-2y8oOC_iHq3tAb5eLejUlgjR-DIVFCWQ4tUl9yHe0ClG5f44AQXaWpKrD33DaDA-5tpU6SL9XqmEyjuW8=))
